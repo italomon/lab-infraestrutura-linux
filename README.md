@@ -246,10 +246,5 @@ lab-infraestrutura-linux/
     └── (capturas dos testes)
 ```
 
-## Próximos passos
 
-- Resolver a permissão de escrita no Samba e registrar a causa
-- Refazer DNS com **bind** e DHCP com **kea**
-- Lab 2: Windows Server com Active Directory, GPO, DNS e DHCP
-- Lab 3: GLPI para simular chamados de suporte N1/N2
-- Preparação para a certificação RHCSA
+
