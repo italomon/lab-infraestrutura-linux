@@ -27,15 +27,15 @@ Todo comando usado está registrado aqui, junto com os erros que apareceram e co
 
 ## Ambiente e diagrama
 
-| Item                 | Detalhe                                                      |
-| -------------------- | ------------------------------------------------------------ |
-| Virtualização        | VirtualBox                                                   |
-| Servidor             | Rocky Linux 10.3 (Minimal Install), 2 GB RAM, 20 GB de disco |
-| Cliente              | Windows 10                                                   |
-| Rede interna         | `labnet`, faixa 192.168.50.0/24                              |
-| Servidor (IP fixo)   | 192.168.50.10 (interface `enp0s8`)                           |
-| Cliente              | 192.168.50.20 (fixo, nos testes) ou DHCP entre .100 e .150   |
-| Internet do servidor | segunda placa em NAT, usada só para baixar pacotes           |
+| Item | Detalhe |
+|---|---|
+| Virtualização | VirtualBox |
+| Servidor | Rocky Linux 10.3 (Minimal Install), 2 GB RAM, 20 GB de disco |
+| Cliente | Windows 10 |
+| Rede interna | `labnet`, faixa 192.168.50.0/24 |
+| Servidor (IP fixo) | 192.168.50.10 (interface `enp0s8`) |
+| Cliente | 192.168.50.20 (fixo, nos testes) ou DHCP entre .100 e .150 |
+| Internet do servidor | segunda placa em NAT, usada só para baixar pacotes |
 
 ```mermaid
 flowchart LR
@@ -246,3 +246,10 @@ lab-infraestrutura-linux/
     └── (capturas dos testes)
 ```
 
+## Próximos passos
+
+- Resolver a permissão de escrita no Samba e registrar a causa
+- Refazer DNS com **bind** e DHCP com **kea**
+- Lab 2: Windows Server com Active Directory, GPO, DNS e DHCP
+- Lab 3: GLPI para simular chamados de suporte N1/N2
+- Preparação para a certificação RHCSA

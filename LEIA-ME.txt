@@ -1,0 +1,14 @@
+Coloque aqui os prints dos testes, com estes nomes (o README já aponta para eles):
+
+01-ip-servidor.png        ip -br a no servidor (192.168.50.10 na enp0s8)
+02-ping-windows.png       ping do Windows para o servidor
+03-dnsmasq-ativo.png      systemctl status dnsmasq (active running)
+04-dhcp-windows.png       ipconfig /all no Windows (IP, DHCP e DNS do servidor)
+05-nslookup.png           nslookup servidor.lab.local
+06-samba-contexto.png     ls -dZ /srv/samba/publico (samba_share_t)
+07-samba-windows.png      pasta \\192.168.50.10\publico aberta no Windows
+08-backup-lista.png       ls -lh /backup e cat /var/log/backup.log
+09-restauracao.png        arquivo restaurado com sucesso
+10-crontab.png            crontab -l
+
+ANTES de subir qualquer print: confira se não aparece senha, token ou dado pessoal.
